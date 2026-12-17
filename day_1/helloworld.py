@@ -1,3 +1,5 @@
+# Day 1: 30 Days of Python Programming
+
 import math
 
 print(3 + 4)
@@ -8,7 +10,6 @@ print(3 % 4) # 3
 print(3 / 4) # 0.75
 print(3 ** 4) # 81
 print(3 // 4) # 0
-
 
 
 print("Ronit")
@@ -24,7 +25,6 @@ print(type(["Asabeneh", "Python", "Finland"])) # list
 print(type("Ronit")) # str
 print(type("Shah")) # str
 print(type("United States")) # str
-
 
 
 # Number
@@ -49,7 +49,6 @@ unique_numbers = {1, 2, 3}
 
 # Dictionary
 person = {"name": "Ronit", "age": 21}
-
 
 # Euclidean distance between (2, 3) and (10, 8)
 distance = math.sqrt(math.pow(10 - 2, 2) + math.pow(8 - 3, 2))
