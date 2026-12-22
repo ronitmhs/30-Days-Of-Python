@@ -13,10 +13,10 @@ I'm working through the course to strengthen my Python fundamentals and build a 
 | 03 | Operators | ✅ |
 | 04 | Strings | ✅ |
 | 05 | Lists | ✅ |
-| 06 | Tuples | ⬜ |
-| 07 | Sets | ⬜ |
-| 08 | Dictionaries | ⬜ |
-| 09 | Conditionals | ⬜ |
+| 06 | Tuples | ✅ |
+| 07 | Sets | ✅ |
+| 08 | Dictionaries | ✅ |
+| 09 | Conditionals | ✅ |
 | 10 | Loops | ⬜ |
 | 11 | Functions | ⬜ |
 | 12 | Modules | ⬜ |
