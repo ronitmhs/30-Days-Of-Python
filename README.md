@@ -17,7 +17,7 @@ I'm working through the course to strengthen my Python fundamentals and build a 
 | 07 | Sets | ✅ |
 | 08 | Dictionaries | ✅ |
 | 09 | Conditionals | ✅ |
-| 10 | Loops | ⬜ |
+| 10 | Loops | ✅ |
 | 11 | Functions | ⬜ |
 | 12 | Modules | ⬜ |
 | 13 | List Comprehension | ⬜ |
