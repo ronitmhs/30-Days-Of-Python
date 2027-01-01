@@ -23,7 +23,7 @@ I'm working through the course to strengthen my Python fundamentals and build a 
 | 13 | List Comprehension | ✅ |
 | 14 | Higher-Order Functions | ✅ |
 | 15 | Python Type Errors | ✅ |
-| 16 | Python Date & Time | ⬜ |
+| 16 | Python Date & Time | ✅ |
 | 17 | Exception Handling | ⬜ |
 | 18 | Regular Expressions | ⬜ |
 | 19 | File Handling | ⬜ |
